@@ -1,0 +1,30 @@
+.horizontal-section {
+  padding: 1rem 2rem;
+}
+
+.horizontal-section h2 {
+  margin-bottom: 0.5rem;
+}
+
+.horizontal-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.horizontal-item {
+  min-width: 200px;
+  padding: 1rem;
+  background-color: var(--card-color);
+  color: var(--text-color);
+  border-radius: 10px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.2s;
+}
+
+.horizontal-item:hover {
+  transform: scale(1.05);
+  background-color: var(--primary-color);
+}

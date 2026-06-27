@@ -1,0 +1,12 @@
+:root {
+  --bg-color: #0f172a;
+  --text-color: #ffffff;
+  --primary-color: #3b82f6;
+  --card-color: #1e293b;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
